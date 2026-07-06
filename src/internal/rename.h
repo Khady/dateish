@@ -1,0 +1,17 @@
+#ifndef DATEISH_INTERNAL_RENAME_H
+#define DATEISH_INTERNAL_RENAME_H
+
+#define tm_to_time_t dateish_internal_tm_to_time_t
+#define show_date_relative dateish_internal_show_date_relative
+#define date_mode_from_type dateish_internal_mode_from_type
+#define show_date dateish_internal_show_date
+#define parse_date_basic dateish_internal_parse_basic
+#define parse_expiry_date dateish_internal_parse_expiry
+#define parse_date dateish_internal_parse
+#define parse_date_format dateish_internal_parse_format
+#define date_mode_release dateish_internal_mode_release
+#define datestamp dateish_internal_datestamp
+#define approxidate_careful dateish_internal_approxidate
+#define date_overflows dateish_internal_overflows
+
+#endif

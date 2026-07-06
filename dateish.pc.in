@@ -1,0 +1,9 @@
+prefix=@PREFIX@
+libdir=@LIBDIR@
+includedir=@INCLUDEDIR@
+
+Name: dateish
+Description: Git-compatible date parsing and formatting
+Version: @VERSION@
+Libs: -L${libdir} -ldateish
+Cflags: -I${includedir}
